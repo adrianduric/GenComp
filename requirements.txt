@@ -1,0 +1,13 @@
+torch
+torchvision
+numpy
+tqdm
+wandb
+nvidia-dali-cuda120
+git+https://github.com/NVIDIA/dllogger@v1.0.0
+pillow
+pynvml
+webdataset
+datasets
+pytorch-transformers
+sacremoses
