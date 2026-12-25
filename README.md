@@ -1,6 +1,6 @@
 # GenComp
 
-Code for the ICLR 2027 paper "Layer-wise Adaptive Gradient Compression with Generalized Error Estimation".
+Code for the ICLR 2027 paper "[Layer-wise Adaptive Gradient Compression with Generalized Error Estimation](https://arxiv.org/abs/2612.40589)".
 
 GenComp selects a compression level per layer (PowerSGD rank, top-k ratio or QSGD bit width) by measuring the error that compression causes, either on the gradients directly (GenComp-G) or on the layer outputs after a simulated update (GenComp-A), with one of five error measures (L2 norm, cosine similarity, KL divergence, Cauchy–Schwarz divergence, MMD), and solving a dynamic program under a communication budget, once (one-shot) or periodically (cyclic).
 
